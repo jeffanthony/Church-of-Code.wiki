@@ -1,0 +1,7 @@
+"Types and shadows" is a term that is used in the Bible to refer to the way in which God used certain people, events, and objects in the Old Testament to foreshadow or prefigure greater realities that were to come in the New Testament.
+
+In the Old Testament, God often used "types" (people or events that were symbolically significant) to point forward to "antitypes" (greater realities that were fulfilled in Jesus Christ). For example, the sacrifices and rituals of the Old Testament were types that pointed forward to the sacrifice of Jesus on the cross, which was the ultimate and perfect sacrifice for sin.
+
+Similarly, certain people in the Old Testament, such as Abraham and Moses, can be seen as types of Christ, in that they prefigured certain aspects of Jesus' life and ministry. For example, Abraham is considered a type of Christ because he was obedient to God and was willing to sacrifice his son Isaac, pointing forward to Jesus' obedience to God and his sacrifice on the cross.
+
+Overall, the idea of types and shadows in the Bible is that God used various people, events, and objects in the Old Testament to reveal to us glimpses of the great things that he would accomplish through Jesus Christ in the New Testament.
