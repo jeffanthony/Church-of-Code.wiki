@@ -1,0 +1,7 @@
+Paul was imprisoned on several occasions, and on at least one occasion, an angel is said to have helped him escape from prison. The account of this event can be found in the book of Acts in the New Testament.
+
+According to the story, Paul and his companion Silas were imprisoned in the city of Philippi for preaching the gospel. While they were in jail, they prayed and sang hymns, and at midnight, there was a great earthquake that shook the foundations of the prison. The doors of the jail were opened, and the chains of the prisoners were unfastened.
+
+When the jailer woke up and saw that the prison doors were open, he assumed that the prisoners had escaped and was about to kill himself. Paul and Silas stopped him and assured him that they were still in the prison. The jailer was so amazed by this that he fell down before them and asked what he needed to do to be saved. Paul and Silas told him about Jesus, and the jailer and his entire household were baptized.
+
+According to the account in Acts, an angel of the Lord then appeared to Paul and Silas and told them to leave the prison and go to the house of a man named Lydia, where they would find some believers who would help them. Paul and Silas obeyed the angel's instructions and left the prison, and from that point on, they were able to continue their missionary journey without further hindrance.
