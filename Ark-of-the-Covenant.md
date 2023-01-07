@@ -3,9 +3,15 @@ The Ark of the Covenant is a sacred artifact that according to the Bible was bui
 Here are the exact specifications for the Ark of the Covenant as described in the Bible:
 
 Length: 4 cubits (about 6 feet or 1.8 meters)
+
 Width: 2.5 cubits (about 3.75 feet or 1.1 meters)
+
 Height: 2.5 cubits (about 3.75 feet or 1.1 meters)
+
 Overlaid with gold
+
 Two golden angels on top
+
 Rings on sides for carrying poles
+
 It is worth noting that the precise dimensions of the Ark may vary somewhat depending on the translation of the original Hebrew text.
