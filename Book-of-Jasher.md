@@ -1,0 +1,5 @@
+The Book of Jasher is an ancient Jewish text that is not considered part of the canon of the Hebrew Bible or the Christian Old Testament. The text is also known as the Book of the Just or the Book of the Upright, and it purports to be a historical record of the events described in the Bible, from the creation of the world to the time of King David.
+
+The Book of Jasher is mentioned in the Bible in Joshua 10:13 and 2 Samuel 1:18, and it is said to contain additional details and accounts of the events described in these passages. However, the authenticity and historical accuracy of the Book of Jasher have been called into question by many scholars, and it is not considered a reliable source of historical or theological information by mainstream Judaism or Christianity.
+
+Despite this, the Book of Jasher has been influential in some Jewish and Christian circles, and it has been cited by a number of early Christian writers, including Origen, Epiphanius, and Augustine. However, it is not considered an authoritative text by mainstream Judaism or Christianity, and its credibility and value as a source of information is generally regarded as questionable.
