@@ -1,0 +1,5 @@
+The Book of Jubilees, also known as the Apocalypse of Moses, is an ancient Jewish text that was likely written in the second century BCE. It is not considered part of the canon of the Hebrew Bible or the Christian Old Testament, but it has had a significant influence on Jewish and Christian theology over the centuries.
+
+The Book of Jubilees purports to be a revelation given to Moses by God on Mount Sinai, and it is written in the form of a first-person narrative. The text describes the history of the world from the creation to the time of the Israelites' arrival in the land of Canaan. It also contains a detailed account of the laws and commandments that God gave to Moses, as well as a prophecy about the future of the Israelites and the coming of a savior.
+
+Like the book of Enoch, the Book of Jubilees is not considered a reliable historical or theological source by mainstream Judaism or Christianity, and its authenticity and historical accuracy have been called into question by many scholars. However, it has been influential in certain Jewish and Christian traditions, and it is considered an important text in the Ethiopian Orthodox Church.
