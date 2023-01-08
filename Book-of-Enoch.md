@@ -1,0 +1,7 @@
+The book of Enoch is a Jewish apocryphal text that was likely written in the second or first century BCE. It is not considered part of the canon of the Hebrew Bible or the Christian Old Testament, but it has had a significant influence on Jewish and Christian theology over the centuries.
+
+The book is named after Enoch, the great-grandfather of Noah, and it purports to describe the visions and revelations that were given to Enoch by God. The text is written in the form of a first-person narrative, and it describes Enoch's experiences as he is taken up into heaven and shown the secrets of the universe.
+
+The book of Enoch contains a number of different sections, including a description of the Watchers, a group of angels who are said to have descended to earth and taken human wives, leading to the birth of a race of giants. The book also contains a prophecy about the coming of a future savior, and a description of the final judgment of the wicked.
+
+Over the centuries, the book of Enoch has been highly influential in Jewish and Christian circles. It has been cited by a number of early Christian writers, including Justin Martyr, Irenaeus, and Tertullian, and it is considered an important text in the Ethiopian Orthodox Church. However, it is not accepted as a reliable source of historical or theological information by mainstream Judaism or Christianity, and its historical accuracy and authenticity have been called into question by many scholars.
