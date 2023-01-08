@@ -1,0 +1,3 @@
+Noah was 600 years old when the great flood occurred. This is stated in Genesis 7:6, which says: "Noah was six hundred years old when the flood of waters came upon the earth." The flood is described in the book of Genesis as a catastrophic event that lasted for 40 days and 40 nights, during which time the waters covered the earth and destroyed everything in their path.
+
+Noah is famous for building the ark, a large boat, as a means of survival for himself, his family, and a selection of animals during the flood. According to the biblical account, Noah and his family, along with the animals on the ark, were the only ones to survive the flood. After the waters receded, Noah and his family emerged from the ark and repopulated the earth.
