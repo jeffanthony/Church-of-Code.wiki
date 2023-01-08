@@ -1,0 +1,5 @@
+Biblical chronology is the study of the dating of events mentioned in the Bible. This can be a complex subject, as the Bible itself does not always provide precise dates for the events it describes. Instead, it often uses various forms of chronology, such as genealogies and other historical records, to provide a framework for understanding the timeline of events.
+
+One of the key considerations in biblical chronology is the use of different calendars and time systems, as the Bible was written over a period of many centuries and in several different cultural and historical contexts. For example, the Hebrew calendar, which is used to calculate dates in the Old Testament, is based on a lunar cycle, while the Gregorian calendar, which is widely used today, is based on a solar cycle. This can make it difficult to accurately align biblical dates with modern calendars.
+
+Despite these challenges, scholars have made significant progress in understanding the chronology of biblical events. There are several resources available that provide detailed timelines and explanations of biblical chronology, including commentaries, reference works, and online resources.
